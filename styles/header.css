@@ -22,3 +22,24 @@
   border-inline: none;
   justify-content: space-between;
 }
+
+@media (max-width: 900px) {
+  #secundario {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  #primario {
+    padding-block: 16px;
+  }
+
+  #primario div:nth-child(1) strong,
+  #primario div:nth-child(3) strong {
+    font-size: 14px;
+  }
+
+  #primario div:nth-child(2) img {
+    width: 140px;
+  }
+}
